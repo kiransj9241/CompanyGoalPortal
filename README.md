@@ -166,5 +166,4 @@ hack/
 
 ---
 
-## 📜 License
-This project is for internal enterprise use by JANMITRA.
+
