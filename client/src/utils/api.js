@@ -5,8 +5,15 @@ const BASE_URL = isProd
     ? 'https://companygoalportal.onrender.com/api'
     : 'http://localhost:5000/api';
 
+let rawBaseUrl = import.meta.env.VITE_API_URL || BASE_URL;
+
+// Ensure baseURL ends with /api
+if (!rawBaseUrl.endsWith('/api') && !rawBaseUrl.endsWith('/api/')) {
+    rawBaseUrl = rawBaseUrl.replace(/\/$/, '') + '/api';
+}
+
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_URL || BASE_URL,
+    baseURL: rawBaseUrl,
 });
 
 api.interceptors.request.use((config) => {
