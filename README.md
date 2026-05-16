@@ -1,4 +1,4 @@
-# 🎯 JANMITRA — Enterprise Goal Setting & Tracking Portal
+#GoalPortal Enterprise Goal Setting & Tracking Portal
 
 A production-ready, full-stack **In-House Goal Setting & Tracking Platform** built for modern enterprises. Replace manual spreadsheets and email chains with a centralized, role-driven digital system for setting, tracking, approving, and auditing organizational goals.
 
