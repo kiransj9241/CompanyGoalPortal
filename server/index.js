@@ -7,8 +7,16 @@ require('dotenv').config();
 const app = express();
 
 // Middleware
+app.use(cors({
+    origin: (origin, callback) => {
+        // Allow requests with no origin (Postman, curl) and all browser origins
+        callback(null, true);
+    },
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization']
+}));
 app.use(express.json());
-app.use(cors());
 app.use(morgan('dev'));
 
 // Database Connection
